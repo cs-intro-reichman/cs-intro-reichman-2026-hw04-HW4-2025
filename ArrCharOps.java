@@ -173,7 +173,7 @@ public class ArrCharOps {
                 if (char1 < char2) {
                     return -1; //str1 is smaller
                 } else {
-                    return 1; //str1 is larger
+                    return 1; //str1 is larger`
                 }
             }
             if (len1 < len2) { //compares lengths
